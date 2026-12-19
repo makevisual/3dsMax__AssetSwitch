@@ -24,7 +24,7 @@ global FN_setup_Initalize
 global ASSET_Functions
 global ASSET_FolderStructure
 
-versionNumber = "1.7.8"
+versionNumber = "1.7.9"
 (local 
 
 	AssetSwitchDirectory = (pathConfig.removePathLeaf (getSourceFileName()))
