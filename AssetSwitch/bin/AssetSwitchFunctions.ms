@@ -138,7 +138,8 @@ struct ASSET_Functions
 			function update_lab_create =
 			(
 				assetNameStr		= makeAssetName()
-				lab_create.text 	= ( @"\Assets\" + ddl_AssetClass.selected + @"\" + assetNameStr + @"\" )
+				assetPrefix = ddl_AssetClass.selected[1] + "_"
+				lab_create.text 	= ( @"\Assets\" + ddl_AssetClass.selected + @"\" + assetPrefix + assetNameStr + @"\" )
 			)
 			function chooseProject_manual =
 			(
